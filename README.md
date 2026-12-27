@@ -56,3 +56,8 @@ argocd/          applications GitOps
 ## Méthode de travail
 
 Voir [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## À propos de l'auteur
+
+Issu d'une école d'ingénieur généraliste et suite à une formation DevOps certifiante, je réalise maintenant des projets personnels me permettant d'utiliser toutes les technologies que j'ai pu apprendre sur le DevOps afin de travailler dans un environnement similaire à celui d'une entreprise.
+Je souhaite à terme devenir DevSecOps.
